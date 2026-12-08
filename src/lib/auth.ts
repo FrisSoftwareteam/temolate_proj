@@ -11,13 +11,13 @@ export const SEATS: Seat[] = [
   {
     id: "supervisor",
     title: "Software Supervisor",
-    password: "supervisor",
+    password: "Software@1234",
     detail: "Enters each software charge, month by month.",
   },
   {
     id: "cfo",
     title: "CFO",
-    password: "cfo",
+    password: "CFO@1234",
     detail: "Works the statements, templates, and the software schedule.",
   },
 ];
